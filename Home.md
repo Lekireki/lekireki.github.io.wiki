@@ -1,4 +1,4 @@
-Welcome to the lekireki.github.io wiki!
+# 本日のまとめ
 
 1. githubのアカウント作成。
 　* 教育機関版プレミアムを申請をし割引
